@@ -46,4 +46,4 @@ pi -e .
 
 ## License
 
-[MIT](LICENSE)
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before 197efff was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained.
